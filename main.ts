@@ -14,6 +14,7 @@ const text =
 // The line is 109 characters, all ASCII, so it is 109 bytes with no
 // trailing newline. ASCII-only is deliberate: byte count equals char
 // count, and a smaller text wins an exact tie on the leaderboard.
+// The guards below fail loudly instead of writing a bad entry.
 if (text.length !== 109) {
   throw new Error(`Expected the 109-character complaint, got ${text.length}`);
 }
